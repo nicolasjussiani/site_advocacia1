@@ -1,0 +1,176 @@
+:root {
+    --primary-color: #007bff;
+    --secondary-color: #0d2c4d;
+    --background-color: #0c141c;
+    --card-bg-color: #1a232f;
+    --text-color: #e0e0e0;
+    --accent-color: #2a8aed;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+    color: var(--text-color);
+    background-color: var(--background-color);
+    scroll-behavior: smooth;
+}
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+    overflow: hidden;
+    padding: 20px 0;
+}
+
+.header {
+    background: var(--secondary-color);
+    padding: 1rem 0;
+    text-align: center;
+    border-bottom: 2px solid var(--accent-color);
+}
+.header h1 {
+    margin: 0;
+    font-size: 2.2rem;
+    font-weight: 600;
+}
+.header p {
+    margin: 5px 0 0;
+    font-style: italic;
+    font-weight: 300;
+}
+
+.hero {
+    background: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url('nicoly.jpeg') no-repeat center center/cover;
+    padding: 100px 0;
+    text-align: center;
+    color: #fff;
+}
+.hero h2 {
+    font-size: 2.8rem;
+    font-weight: 600;
+    margin-bottom: 10px;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+}
+.hero p {
+    font-size: 1.1rem;
+    max-width: 700px;
+    margin: auto;
+    margin-bottom: 30px;
+}
+.btn {
+    display: inline-block;
+    background: var(--primary-color);
+    color: #fff;
+    padding: 12px 30px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: 600;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+.btn:hover {
+    transform: translateY(-3px);
+    background: #0056b3;
+}
+
+.section {
+    padding: 60px 0;
+    text-align: center;
+}
+.section-title {
+    font-size: 2.5rem;
+    font-weight: 600;
+    color: var(--accent-color);
+    margin-bottom: 40px;
+    position: relative;
+    display: inline-block;
+}
+.section-title::after {
+    content: '';
+    display: block;
+    width: 80px;
+    height: 3px;
+    background: var(--primary-color);
+    margin: 10px auto 0;
+}
+
+.services {
+    background-color: var(--card-bg-color);
+}
+.service-cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 30px;
+}
+.card {
+    background: var(--background-color);
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+    width: 30%;
+    min-width: 250px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.5);
+}
+.card .icon {
+    font-size: 3rem;
+    color: var(--primary-color);
+    margin-bottom: 15px;
+}
+.card h3 {
+    font-size: 1.5rem;
+    margin-top: 0;
+    color: #fff;
+}
+
+.about-us {
+    background-color: var(--background-color);
+}
+.about-us p {
+    max-width: 800px;
+    margin: auto;
+    font-size: 1.1rem;
+}
+
+.contact {
+    background: var(--card-bg-color);
+}
+.contact-info {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 30px;
+}
+.contact-info p {
+    font-size: 1.1rem;
+    margin: 10px 0;
+}
+.contact-info p i {
+    color: var(--primary-color);
+    margin-right: 10px;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background: var(--secondary-color);
+    color: #bbb;
+    border-top: 2px solid var(--accent-color);
+}
+
+@media (max-width: 768px) {
+    .service-cards {
+        flex-direction: column;
+        align-items: center;
+    }
+    .card {
+        width: 80%;
+    }
+}
